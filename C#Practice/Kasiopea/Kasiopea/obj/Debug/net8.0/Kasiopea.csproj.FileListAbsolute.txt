@@ -1,0 +1,14 @@
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\bin\Debug\net8.0\Kasiopea.exe
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\bin\Debug\net8.0\Kasiopea.deps.json
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\bin\Debug\net8.0\Kasiopea.runtimeconfig.json
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\bin\Debug\net8.0\Kasiopea.dll
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\bin\Debug\net8.0\Kasiopea.pdb
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\obj\Debug\net8.0\Kasiopea.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\obj\Debug\net8.0\Kasiopea.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\obj\Debug\net8.0\Kasiopea.AssemblyInfo.cs
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\obj\Debug\net8.0\Kasiopea.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\obj\Debug\net8.0\Kasiopea.dll
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\obj\Debug\net8.0\refint\Kasiopea.dll
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\obj\Debug\net8.0\Kasiopea.pdb
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\obj\Debug\net8.0\Kasiopea.genruntimeconfig.cache
+C:\Users\matej\source\repos\Kasiopea\Kasiopea\obj\Debug\net8.0\ref\Kasiopea.dll

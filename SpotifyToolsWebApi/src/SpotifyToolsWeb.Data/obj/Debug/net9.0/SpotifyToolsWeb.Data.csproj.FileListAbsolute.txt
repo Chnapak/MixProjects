@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\bin\Debug\net9.0\SpotifyToolsWeb.Data.deps.json
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\bin\Debug\net9.0\SpotifyToolsWeb.Data.runtimeconfig.json
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\bin\Debug\net9.0\SpotifyToolsWeb.Data.dll
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\bin\Debug\net9.0\SpotifyToolsWeb.Data.pdb
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\obj\Debug\net9.0\SpotifyToolsWeb.Data.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\obj\Debug\net9.0\SpotifyToolsWeb.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\obj\Debug\net9.0\SpotifyToolsWeb.Data.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\obj\Debug\net9.0\SpotifyToolsWeb.Data.AssemblyInfo.cs
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\obj\Debug\net9.0\SpotifyToolsWeb.Data.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\obj\Debug\net9.0\EFCoreNpgsqlNodaTime.cs
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\obj\Debug\net9.0\SpotifyToolsWeb.Data.dll
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\obj\Debug\net9.0\refint\SpotifyToolsWeb.Data.dll
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\obj\Debug\net9.0\SpotifyToolsWeb.Data.pdb
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\obj\Debug\net9.0\SpotifyToolsWeb.Data.genruntimeconfig.cache
+C:\Users\matej\source\repos\SpotifyToolsWebApi\src\SpotifyToolsWeb.Data\obj\Debug\net9.0\ref\SpotifyToolsWeb.Data.dll

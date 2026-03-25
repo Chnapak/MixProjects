@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\bin\Debug\net7.0\CheckForDuplicates.exe
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\bin\Debug\net7.0\CheckForDuplicates.deps.json
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\bin\Debug\net7.0\CheckForDuplicates.runtimeconfig.json
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\bin\Debug\net7.0\CheckForDuplicates.dll
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\bin\Debug\net7.0\CheckForDuplicates.pdb
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\obj\Debug\net7.0\CheckForDuplicates.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\obj\Debug\net7.0\CheckForDuplicates.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\obj\Debug\net7.0\CheckForDuplicates.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\obj\Debug\net7.0\CheckForDuplicates.AssemblyInfo.cs
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\obj\Debug\net7.0\CheckForDuplicates.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\obj\Debug\net7.0\CheckForDuplicates.dll
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\obj\Debug\net7.0\refint\CheckForDuplicates.dll
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\obj\Debug\net7.0\CheckForDuplicates.pdb
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\obj\Debug\net7.0\CheckForDuplicates.genruntimeconfig.cache
+C:\Users\matej\source\repos\CheckForDuplicates\CheckForDuplicates\obj\Debug\net7.0\ref\CheckForDuplicates.dll

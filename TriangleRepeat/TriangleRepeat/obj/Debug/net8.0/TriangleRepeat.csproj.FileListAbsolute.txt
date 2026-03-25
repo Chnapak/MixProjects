@@ -1,0 +1,14 @@
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\bin\Debug\net8.0\TriangleRepeat.exe
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\bin\Debug\net8.0\TriangleRepeat.deps.json
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\bin\Debug\net8.0\TriangleRepeat.runtimeconfig.json
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\bin\Debug\net8.0\TriangleRepeat.dll
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\bin\Debug\net8.0\TriangleRepeat.pdb
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\obj\Debug\net8.0\TriangleRepeat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\obj\Debug\net8.0\TriangleRepeat.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\obj\Debug\net8.0\TriangleRepeat.AssemblyInfo.cs
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\obj\Debug\net8.0\TriangleRepeat.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\obj\Debug\net8.0\TriangleRepeat.dll
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\obj\Debug\net8.0\refint\TriangleRepeat.dll
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\obj\Debug\net8.0\TriangleRepeat.pdb
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\obj\Debug\net8.0\TriangleRepeat.genruntimeconfig.cache
+C:\Users\matej\source\repos\TriangleRepeat\TriangleRepeat\obj\Debug\net8.0\ref\TriangleRepeat.dll

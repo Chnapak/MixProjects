@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\obj\Debug\net7.0\SouboryProcvičování.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\obj\Debug\net7.0\SouboryProcvičování.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\obj\Debug\net7.0\SouboryProcvičování.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\obj\Debug\net7.0\SouboryProcvičování.AssemblyInfo.cs
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\obj\Debug\net7.0\SouboryProcvičování.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\bin\Debug\net7.0\SouboryProcvičování.exe
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\bin\Debug\net7.0\SouboryProcvičování.deps.json
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\bin\Debug\net7.0\SouboryProcvičování.runtimeconfig.json
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\bin\Debug\net7.0\SouboryProcvičování.dll
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\bin\Debug\net7.0\SouboryProcvičování.pdb
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\obj\Debug\net7.0\SouboryProcvičování.dll
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\obj\Debug\net7.0\refint\SouboryProcvičování.dll
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\obj\Debug\net7.0\SouboryProcvičování.pdb
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\obj\Debug\net7.0\SouboryProcvičování.genruntimeconfig.cache
+C:\Users\matej\source\repos\SouboryProcvičování\SouboryProcvičování\obj\Debug\net7.0\ref\SouboryProcvičování.dll

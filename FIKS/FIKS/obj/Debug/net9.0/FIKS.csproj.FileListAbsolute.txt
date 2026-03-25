@@ -1,0 +1,14 @@
+C:\Users\matej\source\repos\FIKS\FIKS\bin\Debug\net9.0\FIKS.exe
+C:\Users\matej\source\repos\FIKS\FIKS\bin\Debug\net9.0\FIKS.deps.json
+C:\Users\matej\source\repos\FIKS\FIKS\bin\Debug\net9.0\FIKS.runtimeconfig.json
+C:\Users\matej\source\repos\FIKS\FIKS\bin\Debug\net9.0\FIKS.dll
+C:\Users\matej\source\repos\FIKS\FIKS\bin\Debug\net9.0\FIKS.pdb
+C:\Users\matej\source\repos\FIKS\FIKS\obj\Debug\net9.0\FIKS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\FIKS\FIKS\obj\Debug\net9.0\FIKS.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\FIKS\FIKS\obj\Debug\net9.0\FIKS.AssemblyInfo.cs
+C:\Users\matej\source\repos\FIKS\FIKS\obj\Debug\net9.0\FIKS.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\FIKS\FIKS\obj\Debug\net9.0\FIKS.dll
+C:\Users\matej\source\repos\FIKS\FIKS\obj\Debug\net9.0\refint\FIKS.dll
+C:\Users\matej\source\repos\FIKS\FIKS\obj\Debug\net9.0\FIKS.pdb
+C:\Users\matej\source\repos\FIKS\FIKS\obj\Debug\net9.0\FIKS.genruntimeconfig.cache
+C:\Users\matej\source\repos\FIKS\FIKS\obj\Debug\net9.0\ref\FIKS.dll

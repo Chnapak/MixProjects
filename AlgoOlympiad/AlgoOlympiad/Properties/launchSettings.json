@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AlgoOlympiad": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

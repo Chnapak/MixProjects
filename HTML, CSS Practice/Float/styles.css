@@ -1,0 +1,21 @@
+body{
+    margin: 0;
+}
+
+.row {
+    
+}
+
+.item {
+    float: left;
+    height: 100px;
+    width: 50%;
+}
+
+.green {
+    background-color: lime;
+}
+
+.blue {
+    background-color: cyan;
+}

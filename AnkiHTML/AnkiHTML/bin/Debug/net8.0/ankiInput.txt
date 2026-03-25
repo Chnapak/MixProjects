@@ -1,0 +1,2 @@
+1;der;Erwachsener;Nur Erwachsene dürfen an dieser Veranstaltung teilnehmen.;[adult, grown-up]
+1;die;Auffahrt;Das <b>Auto</b> parkte auf der Auffahrt vor dem Haus.;[exit]

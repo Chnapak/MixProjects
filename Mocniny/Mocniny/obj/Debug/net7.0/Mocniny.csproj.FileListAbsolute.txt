@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\Mocniny\Mocniny\bin\Debug\net7.0\Mocniny.exe
+C:\Users\matej\source\repos\Mocniny\Mocniny\bin\Debug\net7.0\Mocniny.deps.json
+C:\Users\matej\source\repos\Mocniny\Mocniny\bin\Debug\net7.0\Mocniny.runtimeconfig.json
+C:\Users\matej\source\repos\Mocniny\Mocniny\bin\Debug\net7.0\Mocniny.dll
+C:\Users\matej\source\repos\Mocniny\Mocniny\bin\Debug\net7.0\Mocniny.pdb
+C:\Users\matej\source\repos\Mocniny\Mocniny\obj\Debug\net7.0\Mocniny.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\Mocniny\Mocniny\obj\Debug\net7.0\Mocniny.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\Mocniny\Mocniny\obj\Debug\net7.0\Mocniny.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\Mocniny\Mocniny\obj\Debug\net7.0\Mocniny.AssemblyInfo.cs
+C:\Users\matej\source\repos\Mocniny\Mocniny\obj\Debug\net7.0\Mocniny.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\Mocniny\Mocniny\obj\Debug\net7.0\Mocniny.dll
+C:\Users\matej\source\repos\Mocniny\Mocniny\obj\Debug\net7.0\refint\Mocniny.dll
+C:\Users\matej\source\repos\Mocniny\Mocniny\obj\Debug\net7.0\Mocniny.pdb
+C:\Users\matej\source\repos\Mocniny\Mocniny\obj\Debug\net7.0\Mocniny.genruntimeconfig.cache
+C:\Users\matej\source\repos\Mocniny\Mocniny\obj\Debug\net7.0\ref\Mocniny.dll

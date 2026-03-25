@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matej\\source\\repos\\AlgoOlympiad\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34C309F5-E720-4288-8A98-DA2D0A6584BC}|AlgoOlympiad\\AlgoOlympiad.csproj|c:\\users\\matej\\source\\repos\\algoolympiad\\algoolympiad\\sheep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C309F5-E720-4288-8A98-DA2D0A6584BC}|AlgoOlympiad\\AlgoOlympiad.csproj|solutionrelative:algoolympiad\\sheep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C309F5-E720-4288-8A98-DA2D0A6584BC}|AlgoOlympiad\\AlgoOlympiad.csproj|c:\\users\\matej\\source\\repos\\algoolympiad\\algoolympiad\\cmrmann.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C309F5-E720-4288-8A98-DA2D0A6584BC}|AlgoOlympiad\\AlgoOlympiad.csproj|solutionrelative:algoolympiad\\cmrmann.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C309F5-E720-4288-8A98-DA2D0A6584BC}|AlgoOlympiad\\AlgoOlympiad.csproj|c:\\users\\matej\\source\\repos\\algoolympiad\\algoolympiad\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C309F5-E720-4288-8A98-DA2D0A6584BC}|AlgoOlympiad\\AlgoOlympiad.csproj|solutionrelative:algoolympiad\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Sheep.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\AlgoOlympiad\\AlgoOlympiad\\Sheep.cs",
+              "RelativeDocumentMoniker": "AlgoOlympiad\\Sheep.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\AlgoOlympiad\\AlgoOlympiad\\Sheep.cs",
+              "RelativeToolTip": "AlgoOlympiad\\Sheep.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwEYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-24T10:35:10.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cmrmann.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\AlgoOlympiad\\AlgoOlympiad\\Cmrmann.cs",
+              "RelativeDocumentMoniker": "AlgoOlympiad\\Cmrmann.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\AlgoOlympiad\\AlgoOlympiad\\Cmrmann.cs",
+              "RelativeToolTip": "AlgoOlympiad\\Cmrmann.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwBEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T19:13:12.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\AlgoOlympiad\\AlgoOlympiad\\Program.cs",
+              "RelativeDocumentMoniker": "AlgoOlympiad\\Program.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\AlgoOlympiad\\AlgoOlympiad\\Program.cs",
+              "RelativeToolTip": "AlgoOlympiad\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T19:12:20.825Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\bin\Debug\net7.0\ProjectMatika.exe
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\bin\Debug\net7.0\ProjectMatika.deps.json
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\bin\Debug\net7.0\ProjectMatika.runtimeconfig.json
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\bin\Debug\net7.0\ProjectMatika.dll
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\bin\Debug\net7.0\ProjectMatika.pdb
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\obj\Debug\net7.0\ProjectMatika.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\obj\Debug\net7.0\ProjectMatika.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\obj\Debug\net7.0\ProjectMatika.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\obj\Debug\net7.0\ProjectMatika.AssemblyInfo.cs
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\obj\Debug\net7.0\ProjectMatika.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\obj\Debug\net7.0\ProjectMatika.dll
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\obj\Debug\net7.0\refint\ProjectMatika.dll
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\obj\Debug\net7.0\ProjectMatika.pdb
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\obj\Debug\net7.0\ProjectMatika.genruntimeconfig.cache
+C:\Users\matej\source\repos\ProjectMatika\ProjectMatika\obj\Debug\net7.0\ref\ProjectMatika.dll

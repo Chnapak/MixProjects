@@ -1,0 +1,14 @@
+C:\Users\matej\source\repos\ListMerger\ListMerger\obj\Debug\net7.0\ListMerger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\ListMerger\ListMerger\obj\Debug\net7.0\ListMerger.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\ListMerger\ListMerger\obj\Debug\net7.0\ListMerger.AssemblyInfo.cs
+C:\Users\matej\source\repos\ListMerger\ListMerger\obj\Debug\net7.0\ListMerger.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\ListMerger\ListMerger\bin\Debug\net7.0\ListMerger.exe
+C:\Users\matej\source\repos\ListMerger\ListMerger\bin\Debug\net7.0\ListMerger.deps.json
+C:\Users\matej\source\repos\ListMerger\ListMerger\bin\Debug\net7.0\ListMerger.runtimeconfig.json
+C:\Users\matej\source\repos\ListMerger\ListMerger\bin\Debug\net7.0\ListMerger.dll
+C:\Users\matej\source\repos\ListMerger\ListMerger\bin\Debug\net7.0\ListMerger.pdb
+C:\Users\matej\source\repos\ListMerger\ListMerger\obj\Debug\net7.0\ListMerger.dll
+C:\Users\matej\source\repos\ListMerger\ListMerger\obj\Debug\net7.0\refint\ListMerger.dll
+C:\Users\matej\source\repos\ListMerger\ListMerger\obj\Debug\net7.0\ListMerger.pdb
+C:\Users\matej\source\repos\ListMerger\ListMerger\obj\Debug\net7.0\ListMerger.genruntimeconfig.cache
+C:\Users\matej\source\repos\ListMerger\ListMerger\obj\Debug\net7.0\ref\ListMerger.dll

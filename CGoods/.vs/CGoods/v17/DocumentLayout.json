@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matej\\source\\repos\\CGoods\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFAF94-5F8C-414B-A4B7-99788E255EB4}|CGoods\\CGoods.csproj|c:\\users\\matej\\source\\repos\\cgoods\\cgoods\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28DFAF94-5F8C-414B-A4B7-99788E255EB4}|CGoods\\CGoods.csproj|solutionrelative:cgoods\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFAF94-5F8C-414B-A4B7-99788E255EB4}|CGoods\\CGoods.csproj|c:\\users\\matej\\source\\repos\\cgoods\\cgoods\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{28DFAF94-5F8C-414B-A4B7-99788E255EB4}|CGoods\\CGoods.csproj|solutionrelative:cgoods\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DFAF94-5F8C-414B-A4B7-99788E255EB4}|CGoods\\CGoods.csproj|c:\\users\\matej\\source\\repos\\cgoods\\cgoods\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28DFAF94-5F8C-414B-A4B7-99788E255EB4}|CGoods\\CGoods.csproj|solutionrelative:cgoods\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\CGoods\\CGoods\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "CGoods\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\CGoods\\CGoods\\AssemblyInfo.cs",
+              "RelativeToolTip": "CGoods\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-11T13:59:09.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\CGoods\\CGoods\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CGoods\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\CGoods\\CGoods\\MainWindow.xaml",
+              "RelativeToolTip": "CGoods\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-11T13:59:04.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\CGoods\\CGoods\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CGoods\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\CGoods\\CGoods\\MainWindow.xaml.cs",
+              "RelativeToolTip": "CGoods\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-11T13:59:04.378Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

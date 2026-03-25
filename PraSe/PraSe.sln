@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35521.163 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PraSe", "PraSe\PraSe.csproj", "{B28BA51B-8A04-46F0-AC6F-BC2DE3526BEF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B28BA51B-8A04-46F0-AC6F-BC2DE3526BEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B28BA51B-8A04-46F0-AC6F-BC2DE3526BEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B28BA51B-8A04-46F0-AC6F-BC2DE3526BEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B28BA51B-8A04-46F0-AC6F-BC2DE3526BEF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

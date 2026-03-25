@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|c:\\users\\matej\\source\\repos\\kasiopea2024\\kasiopea2024\\ulohaf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|solutionrelative:kasiopea2024\\ulohaf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|c:\\users\\matej\\source\\repos\\kasiopea2024\\kasiopea2024\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|solutionrelative:kasiopea2024\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|c:\\users\\matej\\source\\repos\\kasiopea2024\\kasiopea2024\\ulohae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|solutionrelative:kasiopea2024\\ulohae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|c:\\users\\matej\\source\\repos\\kasiopea2024\\kasiopea2024\\ulohaa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|solutionrelative:kasiopea2024\\ulohaa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|c:\\users\\matej\\source\\repos\\kasiopea2024\\kasiopea2024\\ulohad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|solutionrelative:kasiopea2024\\ulohad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|c:\\users\\matej\\source\\repos\\kasiopea2024\\kasiopea2024\\ulohac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|solutionrelative:kasiopea2024\\ulohac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|c:\\users\\matej\\source\\repos\\kasiopea2024\\kasiopea2024\\ulohab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C95948-F8FB-45A1-A384-B77CB1EFD5E6}|Kasiopea2024\\Kasiopea2024.csproj|solutionrelative:kasiopea2024\\ulohab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UlohaF.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaF.cs",
+              "RelativeDocumentMoniker": "Kasiopea2024\\UlohaF.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaF.cs",
+              "RelativeToolTip": "Kasiopea2024\\UlohaF.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAUwDoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:53:28.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UlohaE.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaE.cs",
+              "RelativeDocumentMoniker": "Kasiopea2024\\UlohaE.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaE.cs",
+              "RelativeToolTip": "Kasiopea2024\\UlohaE.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAASwHIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T23:14:38.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UlohaD.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaD.cs",
+              "RelativeDocumentMoniker": "Kasiopea2024\\UlohaD.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaD.cs",
+              "RelativeToolTip": "Kasiopea2024\\UlohaD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T20:29:42.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UlohaB.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaB.cs",
+              "RelativeDocumentMoniker": "Kasiopea2024\\UlohaB.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaB.cs",
+              "RelativeToolTip": "Kasiopea2024\\UlohaB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T19:52:13.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UlohaC.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaC.cs",
+              "RelativeDocumentMoniker": "Kasiopea2024\\UlohaC.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaC.cs",
+              "RelativeToolTip": "Kasiopea2024\\UlohaC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T15:32:56.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UlohaA.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaA.cs",
+              "RelativeDocumentMoniker": "Kasiopea2024\\UlohaA.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\UlohaA.cs",
+              "RelativeToolTip": "Kasiopea2024\\UlohaA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T14:35:24.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\Program.cs",
+              "RelativeDocumentMoniker": "Kasiopea2024\\Program.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\Program.cs",
+              "RelativeToolTip": "Kasiopea2024\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T14:34:49.953Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

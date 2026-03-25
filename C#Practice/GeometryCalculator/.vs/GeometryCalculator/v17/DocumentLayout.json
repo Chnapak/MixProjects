@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matej\\source\\repos\\C#Practice\\GeometryCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8340F4B2-A4FC-46E2-83D8-DAB54D30EDF2}|GeometryCalculator\\GeometryCalculator.csproj|c:\\users\\matej\\source\\repos\\c#practice\\geometrycalculator\\geometrycalculator\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8340F4B2-A4FC-46E2-83D8-DAB54D30EDF2}|GeometryCalculator\\GeometryCalculator.csproj|solutionrelative:geometrycalculator\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8340F4B2-A4FC-46E2-83D8-DAB54D30EDF2}|GeometryCalculator\\GeometryCalculator.csproj|c:\\users\\matej\\source\\repos\\c#practice\\geometrycalculator\\geometrycalculator\\geometrycalculatorapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8340F4B2-A4FC-46E2-83D8-DAB54D30EDF2}|GeometryCalculator\\GeometryCalculator.csproj|solutionrelative:geometrycalculator\\geometrycalculatorapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8340F4B2-A4FC-46E2-83D8-DAB54D30EDF2}|GeometryCalculator\\GeometryCalculator.csproj|c:\\users\\matej\\source\\repos\\c#practice\\geometrycalculator\\geometrycalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8340F4B2-A4FC-46E2-83D8-DAB54D30EDF2}|GeometryCalculator\\GeometryCalculator.csproj|solutionrelative:geometrycalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Triangle.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\C#Practice\\GeometryCalculator\\GeometryCalculator\\Triangle.cs",
+              "RelativeDocumentMoniker": "GeometryCalculator\\Triangle.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\C#Practice\\GeometryCalculator\\GeometryCalculator\\Triangle.cs",
+              "RelativeToolTip": "GeometryCalculator\\Triangle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T15:28:09.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GeometryCalculatorApp.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\C#Practice\\GeometryCalculator\\GeometryCalculator\\GeometryCalculatorApp.cs",
+              "RelativeDocumentMoniker": "GeometryCalculator\\GeometryCalculatorApp.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\C#Practice\\GeometryCalculator\\GeometryCalculator\\GeometryCalculatorApp.cs",
+              "RelativeToolTip": "GeometryCalculator\\GeometryCalculatorApp.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T15:28:09.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\C#Practice\\GeometryCalculator\\GeometryCalculator\\Program.cs",
+              "RelativeDocumentMoniker": "GeometryCalculator\\Program.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\C#Practice\\GeometryCalculator\\GeometryCalculator\\Program.cs",
+              "RelativeToolTip": "GeometryCalculator\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T15:28:09.451Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

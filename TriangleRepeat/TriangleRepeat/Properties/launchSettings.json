@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TriangleRepeat": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

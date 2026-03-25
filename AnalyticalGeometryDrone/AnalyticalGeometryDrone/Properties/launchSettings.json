@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AnalyticalGeometryDrone": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

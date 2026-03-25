@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\bin\Debug\net7.0\KoloStesti.exe
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\bin\Debug\net7.0\KoloStesti.deps.json
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\bin\Debug\net7.0\KoloStesti.runtimeconfig.json
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\bin\Debug\net7.0\KoloStesti.dll
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\bin\Debug\net7.0\KoloStesti.pdb
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\obj\Debug\net7.0\KoloStesti.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\obj\Debug\net7.0\KoloStesti.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\obj\Debug\net7.0\KoloStesti.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\obj\Debug\net7.0\KoloStesti.AssemblyInfo.cs
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\obj\Debug\net7.0\KoloStesti.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\obj\Debug\net7.0\KoloStesti.dll
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\obj\Debug\net7.0\refint\KoloStesti.dll
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\obj\Debug\net7.0\KoloStesti.pdb
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\obj\Debug\net7.0\KoloStesti.genruntimeconfig.cache
+C:\Users\matej\source\repos\KoloStesti\KoloStesti\obj\Debug\net7.0\ref\KoloStesti.dll

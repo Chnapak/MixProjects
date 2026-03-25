@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\WallsApp\WallsApp\bin\Debug\net7.0\WallsApp.exe
+C:\Users\matej\source\repos\WallsApp\WallsApp\bin\Debug\net7.0\WallsApp.deps.json
+C:\Users\matej\source\repos\WallsApp\WallsApp\bin\Debug\net7.0\WallsApp.runtimeconfig.json
+C:\Users\matej\source\repos\WallsApp\WallsApp\bin\Debug\net7.0\WallsApp.dll
+C:\Users\matej\source\repos\WallsApp\WallsApp\bin\Debug\net7.0\WallsApp.pdb
+C:\Users\matej\source\repos\WallsApp\WallsApp\obj\Debug\net7.0\WallsApp.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\WallsApp\WallsApp\obj\Debug\net7.0\WallsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\WallsApp\WallsApp\obj\Debug\net7.0\WallsApp.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\WallsApp\WallsApp\obj\Debug\net7.0\WallsApp.AssemblyInfo.cs
+C:\Users\matej\source\repos\WallsApp\WallsApp\obj\Debug\net7.0\WallsApp.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\WallsApp\WallsApp\obj\Debug\net7.0\WallsApp.dll
+C:\Users\matej\source\repos\WallsApp\WallsApp\obj\Debug\net7.0\refint\WallsApp.dll
+C:\Users\matej\source\repos\WallsApp\WallsApp\obj\Debug\net7.0\WallsApp.pdb
+C:\Users\matej\source\repos\WallsApp\WallsApp\obj\Debug\net7.0\WallsApp.genruntimeconfig.cache
+C:\Users\matej\source\repos\WallsApp\WallsApp\obj\Debug\net7.0\ref\WallsApp.dll

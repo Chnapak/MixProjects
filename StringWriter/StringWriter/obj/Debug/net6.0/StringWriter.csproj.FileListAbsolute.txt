@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\StringWriter\StringWriter\bin\Debug\net6.0\StringWriter.exe
+C:\Users\matej\source\repos\StringWriter\StringWriter\bin\Debug\net6.0\StringWriter.deps.json
+C:\Users\matej\source\repos\StringWriter\StringWriter\bin\Debug\net6.0\StringWriter.runtimeconfig.json
+C:\Users\matej\source\repos\StringWriter\StringWriter\bin\Debug\net6.0\StringWriter.dll
+C:\Users\matej\source\repos\StringWriter\StringWriter\bin\Debug\net6.0\StringWriter.pdb
+C:\Users\matej\source\repos\StringWriter\StringWriter\obj\Debug\net6.0\StringWriter.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\StringWriter\StringWriter\obj\Debug\net6.0\StringWriter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\StringWriter\StringWriter\obj\Debug\net6.0\StringWriter.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\StringWriter\StringWriter\obj\Debug\net6.0\StringWriter.AssemblyInfo.cs
+C:\Users\matej\source\repos\StringWriter\StringWriter\obj\Debug\net6.0\StringWriter.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\StringWriter\StringWriter\obj\Debug\net6.0\StringWriter.dll
+C:\Users\matej\source\repos\StringWriter\StringWriter\obj\Debug\net6.0\refint\StringWriter.dll
+C:\Users\matej\source\repos\StringWriter\StringWriter\obj\Debug\net6.0\StringWriter.pdb
+C:\Users\matej\source\repos\StringWriter\StringWriter\obj\Debug\net6.0\StringWriter.genruntimeconfig.cache
+C:\Users\matej\source\repos\StringWriter\StringWriter\obj\Debug\net6.0\ref\StringWriter.dll

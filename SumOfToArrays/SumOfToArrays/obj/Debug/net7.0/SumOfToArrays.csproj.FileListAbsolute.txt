@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\obj\Debug\net7.0\SumOfToArrays.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\obj\Debug\net7.0\SumOfToArrays.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\obj\Debug\net7.0\SumOfToArrays.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\obj\Debug\net7.0\SumOfToArrays.AssemblyInfo.cs
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\obj\Debug\net7.0\SumOfToArrays.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\bin\Debug\net7.0\SumOfToArrays.exe
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\bin\Debug\net7.0\SumOfToArrays.deps.json
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\bin\Debug\net7.0\SumOfToArrays.runtimeconfig.json
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\bin\Debug\net7.0\SumOfToArrays.dll
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\bin\Debug\net7.0\SumOfToArrays.pdb
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\obj\Debug\net7.0\SumOfToArrays.dll
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\obj\Debug\net7.0\refint\SumOfToArrays.dll
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\obj\Debug\net7.0\SumOfToArrays.pdb
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\obj\Debug\net7.0\SumOfToArrays.genruntimeconfig.cache
+C:\Users\matej\source\repos\SumOfToArrays\SumOfToArrays\obj\Debug\net7.0\ref\SumOfToArrays.dll

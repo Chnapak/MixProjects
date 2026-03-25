@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\bin\Debug\net6.0\Vysvetleni.exe
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\bin\Debug\net6.0\Vysvetleni.deps.json
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\bin\Debug\net6.0\Vysvetleni.runtimeconfig.json
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\bin\Debug\net6.0\Vysvetleni.dll
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\bin\Debug\net6.0\Vysvetleni.pdb
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\obj\Debug\net6.0\Vysvetleni.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\obj\Debug\net6.0\Vysvetleni.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\obj\Debug\net6.0\Vysvetleni.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\obj\Debug\net6.0\Vysvetleni.AssemblyInfo.cs
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\obj\Debug\net6.0\Vysvetleni.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\obj\Debug\net6.0\Vysvetleni.dll
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\obj\Debug\net6.0\refint\Vysvetleni.dll
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\obj\Debug\net6.0\Vysvetleni.pdb
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\obj\Debug\net6.0\Vysvetleni.genruntimeconfig.cache
+C:\Users\matej\source\repos\Vysvetleni\Vysvetleni\obj\Debug\net6.0\ref\Vysvetleni.dll

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "RepeatedOnes": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

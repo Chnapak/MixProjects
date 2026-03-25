@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AlgorithmizationDatastruct": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

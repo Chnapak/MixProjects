@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "d7gimPcWRs4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\matej\\source\\repos\\Kasiopea2024\\Kasiopea2024\\Kasiopea2024.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\matej\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.21.0\\microsoft.visualstudio.azure.containers.tools.targets.1.21.0.nupkg.sha512"
+  ],
+  "logs": []
+}

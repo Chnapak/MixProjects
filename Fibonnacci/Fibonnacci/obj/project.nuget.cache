@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "+9iFotZz5hw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\matej\\source\\repos\\Fibonnacci\\Fibonnacci\\Fibonnacci.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\matej\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.21.0\\microsoft.visualstudio.azure.containers.tools.targets.1.21.0.nupkg.sha512"
+  ],
+  "logs": []
+}

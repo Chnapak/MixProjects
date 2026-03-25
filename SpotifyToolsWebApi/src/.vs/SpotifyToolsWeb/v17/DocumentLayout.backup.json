@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC465D17-6491-40E5-AE2E-550575DDBE50}|SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj|c:\\users\\matej\\source\\repos\\spotifytoolswebapi\\src\\spotifytoolsweb.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC465D17-6491-40E5-AE2E-550575DDBE50}|SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj|solutionrelative:spotifytoolsweb.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6231960D-D50B-4B63-962A-64E34F4334C2}|SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj|c:\\users\\matej\\source\\repos\\spotifytoolswebapi\\src\\spotifytoolsweb.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6231960D-D50B-4B63-962A-64E34F4334C2}|SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj|solutionrelative:spotifytoolsweb.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC465D17-6491-40E5-AE2E-550575DDBE50}|SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj|c:\\users\\matej\\source\\repos\\spotifytoolswebapi\\src\\spotifytoolsweb.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC465D17-6491-40E5-AE2E-550575DDBE50}|SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj|solutionrelative:spotifytoolsweb.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6231960D-D50B-4B63-962A-64E34F4334C2}|SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj|c:\\users\\matej\\source\\repos\\spotifytoolswebapi\\src\\spotifytoolsweb.api\\utils\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6231960D-D50B-4B63-962A-64E34F4334C2}|SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj|solutionrelative:spotifytoolsweb.api\\utils\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC465D17-6491-40E5-AE2E-550575DDBE50}|SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj|c:\\users\\matej\\source\\repos\\spotifytoolswebapi\\src\\spotifytoolsweb.data\\spotifytoolsweb.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AC465D17-6491-40E5-AE2E-550575DDBE50}|SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj|solutionrelative:spotifytoolsweb.data\\spotifytoolsweb.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC465D17-6491-40E5-AE2E-550575DDBE50}|SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj|c:\\users\\matej\\source\\repos\\spotifytoolswebapi\\src\\spotifytoolsweb.data\\entities\\identity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC465D17-6491-40E5-AE2E-550575DDBE50}|SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj|solutionrelative:spotifytoolsweb.data\\entities\\identity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC465D17-6491-40E5-AE2E-550575DDBE50}|SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj|c:\\users\\matej\\source\\repos\\spotifytoolswebapi\\src\\spotifytoolsweb.data\\spotifytoolsweb.data.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{AC465D17-6491-40E5-AE2E-550575DDBE50}|SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj|solutionrelative:spotifytoolsweb.data\\spotifytoolsweb.data.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6231960D-D50B-4B63-962A-64E34F4334C2}|SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj|c:\\users\\matej\\source\\repos\\spotifytoolswebapi\\src\\spotifytoolsweb.api\\spotifytoolsweb.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6231960D-D50B-4B63-962A-64E34F4334C2}|SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj|solutionrelative:spotifytoolsweb.api\\spotifytoolsweb.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6231960D-D50B-4B63-962A-64E34F4334C2}|SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj|c:\\users\\matej\\source\\repos\\spotifytoolswebapi\\src\\spotifytoolsweb.api\\spotifytoolsweb.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6231960D-D50B-4B63-962A-64E34F4334C2}|SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj|solutionrelative:spotifytoolsweb.api\\spotifytoolsweb.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SpotifyToolsWeb.Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Data\\AppDbContext.cs",
+              "RelativeToolTip": "SpotifyToolsWeb.Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T12:29:13.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Data\\Class1.cs",
+              "RelativeDocumentMoniker": "SpotifyToolsWeb.Data\\Class1.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Data\\Class1.cs",
+              "RelativeToolTip": "SpotifyToolsWeb.Data\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T12:25:52.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SpotifyToolsWeb.Data",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj",
+              "RelativeDocumentMoniker": "SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj",
+              "RelativeToolTip": "SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-17T12:24:17.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Data\\Entities\\Identity\\AppUser.cs",
+              "RelativeDocumentMoniker": "SpotifyToolsWeb.Data\\Entities\\Identity\\AppUser.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Data\\Entities\\Identity\\AppUser.cs",
+              "RelativeToolTip": "SpotifyToolsWeb.Data\\Entities\\Identity\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T12:25:20.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SpotifyToolsWeb.Api",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj",
+              "RelativeDocumentMoniker": "SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj",
+              "RelativeToolTip": "SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-17T12:23:26.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SpotifyToolsWeb.Data",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj",
+              "RelativeDocumentMoniker": "SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj",
+              "RelativeToolTip": "SpotifyToolsWeb.Data\\SpotifyToolsWeb.Data.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-17T12:23:14.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Api\\Utils\\Class.cs",
+              "RelativeDocumentMoniker": "SpotifyToolsWeb.Api\\Utils\\Class.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Api\\Utils\\Class.cs",
+              "RelativeToolTip": "SpotifyToolsWeb.Api\\Utils\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T12:15:53.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Api\\Program.cs",
+              "RelativeDocumentMoniker": "SpotifyToolsWeb.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Api\\Program.cs",
+              "RelativeToolTip": "SpotifyToolsWeb.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T12:10:02.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SpotifyToolsWeb.Api",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj",
+              "RelativeDocumentMoniker": "SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\SpotifyToolsWebApi\\src\\SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj",
+              "RelativeToolTip": "SpotifyToolsWeb.Api\\SpotifyToolsWeb.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-17T12:23:23.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

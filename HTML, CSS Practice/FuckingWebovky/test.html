@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1 id="title">
+        Survey Form
+    </h1>
+    <p id="description">
+        Thank you for taking the time to help us improve the platform.
+    </p>
+    <fieldset>
+        <form id="survey-form">
+            <label id="name-label">
+                Enter your name:
+                <input required id="name" type="text" placeholder="John Doe">
+            </label>
+            <label id="email-label">
+                Enter your email:
+                <input required id="email" type="email" placeholder="john.doe@gmail.com">
+            </label>
+            <label id="number-label">
+                Pick a number from 0 to 10:
+                <input id="number" type="number" min="0" max="10" placeholder="7">
+            </label>
+            <label>
+                Pick which gender are you attracted to:
+                <select id="dropdown">
+                    <option>
+                        Male
+                    </option>
+                    <option>
+                        Female
+                    </option>
+                </select>
+            </label>
+            <label>
+                You sure?
+                <input name="certain" type="radio" value="yes">
+                Yes
+                <input name="certain" type="radio" value="no">
+                No
+            </label>
+            <label>
+                Pick food you like:
+                <input type="checkbox" value="strawberry">
+                strawberry
+                <input type="checkbox" value="apple">
+                apple
+                <input type="checkbox" value="banana">
+                banana
+            </label>
+            <label>
+                Anything to add?
+                <textarea cols="30" rows="10"></textarea>
+            </label>
+            <label>
+                <input id="submit" type="submit">
+            </label>
+        </form>
+    </fieldset>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/matej/source/repos/media/videos/mainm/1080p60/partial_movie_files/TrapezoidScene/1413466013_1608783550_223132457.mp4'
+file 'file:C:/Users/matej/source/repos/media/videos/mainm/1080p60/partial_movie_files/TrapezoidScene/1672018281_345352296_584274970.mp4'
+file 'file:C:/Users/matej/source/repos/media/videos/mainm/1080p60/partial_movie_files/TrapezoidScene/1672018281_2343721159_2556672475.mp4'
+file 'file:C:/Users/matej/source/repos/media/videos/mainm/1080p60/partial_movie_files/TrapezoidScene/1672018281_345352296_3981967579.mp4'
+file 'file:C:/Users/matej/source/repos/media/videos/mainm/1080p60/partial_movie_files/TrapezoidScene/1672018281_404972115_1195923540.mp4'
+file 'file:C:/Users/matej/source/repos/media/videos/mainm/1080p60/partial_movie_files/TrapezoidScene/1672018281_345352296_2631499151.mp4'

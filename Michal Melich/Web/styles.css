@@ -1,0 +1,111 @@
+body {
+    margin: 0; /* Odstaranění bílé mezery na začátku */
+}
+
+.contents-panel__header {
+    width: 100%;
+
+    background-color: rgb(150, 144, 144);   /* Random barva */
+
+    margin: 0 auto; /* Horizontálně uprostřed */ 
+
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+}
+
+.boundary {
+    clear: both;
+    width: 35px;
+    height: 35px;
+    margin: 0px 0px 0px 10px; /* Vertikálně uprostřed s tvrdým odstupem od levé strany */
+    display: flex;
+    
+}
+
+.logo{ 
+    width: 30px;
+    height: 30px; /* Trvdě zadané proporce */
+    border-radius: 100%; /* Zakulacení čtverce */ 
+    background-color: rgb(85, 159, 244); /* Random barva #2 */
+    align-self: center;
+    margin: 0 auto; 
+}
+
+.header__nadpis {
+    font-size: 25px; 
+    margin: 0 auto; /* Není úplně ve středu, netuším jak vyřešit */
+}
+
+.navigation {
+    float: right; /* Vpravo v hlavičce */ 
+    margin: auto 10px auto 0px; /* Horizontálně uprostřed s tvrdým odstupem od pravé strany */
+}
+
+.contents-panel__content {
+    width: 80%; /* Trvdě zadané proporce hlavičky */
+    margin: 10px auto 0px auto; /* Vertikálně uprostřed */ 
+    
+    background-color: lightgrey; /* Random barva 3# */
+}
+
+.content__paragraph {
+    width: 80%;
+    margin: 0px auto; /* Uprostřed horizontalně v content blocku */
+    padding: 10px; /* Rozestupy mezi odstavci */
+}
+
+.contents-panel__footer {
+    background-color: black;
+    margin: 10px 0 0 0;
+    height: 150px;
+    display: flex; 
+    justify-content: space-between; /* Něco něco něco bla bla bla... úplně nevím jak tohle funguje, ale potřebuji to na float.*/
+}
+
+.footer__info-block--left {
+    color: white;
+    margin: auto 0 auto 20%;
+    float: left;
+    width: 300px;
+}
+
+.footer__info-block--right {
+    float: right;
+    margin: auto 20% auto 0;
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+}
+
+.side-panel {
+    position: fixed;
+    right: 0px;
+    width: 300px;
+    height: 100%;
+    background-color: lightgray;
+}
+
+.contents-panel {
+    width: 1280px;
+}
+
+.side-panel__item {
+    display: flex;
+    width: 250px;
+    margin: 0 auto 0 auto;
+    padding: 10px 0;
+}
+
+.side-panel__directory__logo{
+    margin: 0;
+}
+
+.side-panel__directory__link {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.search-bar__button {
+   margin-left: auto;
+}

@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\bin\Debug\net7.0\SpanishHomework.exe
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\bin\Debug\net7.0\SpanishHomework.deps.json
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\bin\Debug\net7.0\SpanishHomework.runtimeconfig.json
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\bin\Debug\net7.0\SpanishHomework.dll
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\bin\Debug\net7.0\SpanishHomework.pdb
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\obj\Debug\net7.0\SpanishHomework.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\obj\Debug\net7.0\SpanishHomework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\obj\Debug\net7.0\SpanishHomework.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\obj\Debug\net7.0\SpanishHomework.AssemblyInfo.cs
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\obj\Debug\net7.0\SpanishHomework.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\obj\Debug\net7.0\SpanishHomework.dll
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\obj\Debug\net7.0\refint\SpanishHomework.dll
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\obj\Debug\net7.0\SpanishHomework.pdb
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\obj\Debug\net7.0\SpanishHomework.genruntimeconfig.cache
+C:\Users\matej\source\repos\SpanishHomework\SpanishHomework\obj\Debug\net7.0\ref\SpanishHomework.dll

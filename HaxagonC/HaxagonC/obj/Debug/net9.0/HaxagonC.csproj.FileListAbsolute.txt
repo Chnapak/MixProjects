@@ -1,0 +1,14 @@
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\bin\Debug\net9.0\HaxagonC.exe
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\bin\Debug\net9.0\HaxagonC.deps.json
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\bin\Debug\net9.0\HaxagonC.runtimeconfig.json
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\bin\Debug\net9.0\HaxagonC.dll
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\bin\Debug\net9.0\HaxagonC.pdb
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\obj\Debug\net9.0\HaxagonC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\obj\Debug\net9.0\HaxagonC.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\obj\Debug\net9.0\HaxagonC.AssemblyInfo.cs
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\obj\Debug\net9.0\HaxagonC.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\obj\Debug\net9.0\HaxagonC.dll
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\obj\Debug\net9.0\refint\HaxagonC.dll
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\obj\Debug\net9.0\HaxagonC.pdb
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\obj\Debug\net9.0\HaxagonC.genruntimeconfig.cache
+C:\Users\matej\source\repos\HaxagonC\HaxagonC\obj\Debug\net9.0\ref\HaxagonC.dll

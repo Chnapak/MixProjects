@@ -1,0 +1,83 @@
+p {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+}
+
+.header {
+    height: 300px;
+    width: 100%;
+    justify-items: center;
+}
+
+.articles {
+    height: 600px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.article {
+    height: 100%;
+    width: 30%;
+}
+
+.article__name {
+    height: 2%;
+}
+
+.image {
+    width: 100%;
+    height: 300px;
+    background-image: url("https://placehold.co/600x400/EEE/31343C");
+}
+
+.description {
+    height: 200px;
+}
+
+.infographic {
+    height: 600px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-image: url("https://placehold.co/600x400/EEE/31343C");
+}
+
+.side {
+    width: 50%;
+}
+
+.side--blured {
+    z-index: 1;
+    background-color: #ffffff4c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(5px);
+}
+
+.text-wraper {
+    width: 90%;
+    height: 90%;
+}
+
+.text-wraper__header {
+    width: 100%;
+}
+
+.text-wraper__description {
+    padding-top: 10px;
+    width: 100%;
+}
+
+.image, .side--blured {
+    /* Pro vizualizaci
+    border-color: black;
+    border-style: solid;
+    border-width: 1px;
+    */
+}

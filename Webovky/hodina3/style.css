@@ -1,0 +1,23 @@
+body {
+	margin: 0;
+}
+
+h1 {
+	margin-top: 0;
+}
+
+#main{
+	background-color: red;
+}
+
+.content .extra p{
+	background-color: blue;
+}
+
+.prispevvek .extra p{
+	background-color: lime;
+}
+
+h1.extra.nadpis {
+	background-color: black;
+}

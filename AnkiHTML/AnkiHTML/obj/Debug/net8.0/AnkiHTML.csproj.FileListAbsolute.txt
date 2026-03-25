@@ -1,0 +1,14 @@
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\bin\Debug\net8.0\AnkiHTML.exe
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\bin\Debug\net8.0\AnkiHTML.deps.json
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\bin\Debug\net8.0\AnkiHTML.runtimeconfig.json
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\bin\Debug\net8.0\AnkiHTML.dll
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\bin\Debug\net8.0\AnkiHTML.pdb
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\obj\Debug\net8.0\AnkiHTML.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\obj\Debug\net8.0\AnkiHTML.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\obj\Debug\net8.0\AnkiHTML.AssemblyInfo.cs
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\obj\Debug\net8.0\AnkiHTML.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\obj\Debug\net8.0\AnkiHTML.dll
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\obj\Debug\net8.0\refint\AnkiHTML.dll
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\obj\Debug\net8.0\AnkiHTML.pdb
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\obj\Debug\net8.0\AnkiHTML.genruntimeconfig.cache
+C:\Users\matej\source\repos\AnkiHTML\AnkiHTML\obj\Debug\net8.0\ref\AnkiHTML.dll

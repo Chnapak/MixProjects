@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "x0a7aLWLPrU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\matej\\source\\repos\\PraSe\\PraSe\\PraSe.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\matej\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.21.0\\microsoft.visualstudio.azure.containers.tools.targets.1.21.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\bin\Debug\net7.0\RomanToInt.exe
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\bin\Debug\net7.0\RomanToInt.deps.json
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\bin\Debug\net7.0\RomanToInt.runtimeconfig.json
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\bin\Debug\net7.0\RomanToInt.dll
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\bin\Debug\net7.0\RomanToInt.pdb
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\obj\Debug\net7.0\RomanToInt.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\obj\Debug\net7.0\RomanToInt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\obj\Debug\net7.0\RomanToInt.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\obj\Debug\net7.0\RomanToInt.AssemblyInfo.cs
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\obj\Debug\net7.0\RomanToInt.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\obj\Debug\net7.0\RomanToInt.dll
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\obj\Debug\net7.0\refint\RomanToInt.dll
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\obj\Debug\net7.0\RomanToInt.pdb
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\obj\Debug\net7.0\RomanToInt.genruntimeconfig.cache
+C:\Users\matej\source\repos\RomanToInt\RomanToInt\obj\Debug\net7.0\ref\RomanToInt.dll

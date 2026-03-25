@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\Vektory\Vektory\bin\Debug\net7.0\Neuroscience.exe
+C:\Users\matej\source\repos\Vektory\Vektory\bin\Debug\net7.0\Neuroscience.deps.json
+C:\Users\matej\source\repos\Vektory\Vektory\bin\Debug\net7.0\Neuroscience.runtimeconfig.json
+C:\Users\matej\source\repos\Vektory\Vektory\bin\Debug\net7.0\Neuroscience.dll
+C:\Users\matej\source\repos\Vektory\Vektory\bin\Debug\net7.0\Neuroscience.pdb
+C:\Users\matej\source\repos\Vektory\Vektory\obj\Debug\net7.0\Neuroscience.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\Vektory\Vektory\obj\Debug\net7.0\Neuroscience.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\Vektory\Vektory\obj\Debug\net7.0\Neuroscience.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\Vektory\Vektory\obj\Debug\net7.0\Neuroscience.AssemblyInfo.cs
+C:\Users\matej\source\repos\Vektory\Vektory\obj\Debug\net7.0\Neuroscience.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\Vektory\Vektory\obj\Debug\net7.0\Neuroscience.dll
+C:\Users\matej\source\repos\Vektory\Vektory\obj\Debug\net7.0\refint\Neuroscience.dll
+C:\Users\matej\source\repos\Vektory\Vektory\obj\Debug\net7.0\Neuroscience.pdb
+C:\Users\matej\source\repos\Vektory\Vektory\obj\Debug\net7.0\Neuroscience.genruntimeconfig.cache
+C:\Users\matej\source\repos\Vektory\Vektory\obj\Debug\net7.0\ref\Neuroscience.dll

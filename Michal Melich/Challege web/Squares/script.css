@@ -1,0 +1,42 @@
+body {
+    display: flex;
+    margin: 0;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+}
+
+.parent>div {
+    background-color: brown;
+    width: 100px;
+    height: 100px;
+    transition: all 300ms ease-in;
+}
+
+.parent>div:hover {
+    background-color: green;
+    transform: scale(1.1);
+}
+
+.parent>.different:hover {
+    background-color: purple;
+    transform: rotate(10deg);
+}
+
+.different:hover~.reaction {
+    background-color: purple;
+    scale: 1.1;
+    rotate: 10deg;
+}
+
+.different:hover+.reaction {
+    background-color: purple;
+    scale: 1.1;
+    rotate: 10deg;
+}

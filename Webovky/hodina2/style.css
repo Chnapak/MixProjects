@@ -1,0 +1,14 @@
+body {
+    background-color: cyan;
+    margin: 0;
+}
+h1{
+    background-color: red;
+    color: limegreen;
+}
+#main{
+    background-color: red;
+}
+.content .extra p{
+    background-color: blue;
+}

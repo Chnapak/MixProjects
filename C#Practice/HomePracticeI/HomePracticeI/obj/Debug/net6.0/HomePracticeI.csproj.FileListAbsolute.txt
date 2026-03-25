@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\bin\Debug\net6.0\HomePracticeI.exe
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\bin\Debug\net6.0\HomePracticeI.deps.json
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\bin\Debug\net6.0\HomePracticeI.runtimeconfig.json
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\bin\Debug\net6.0\HomePracticeI.dll
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\bin\Debug\net6.0\HomePracticeI.pdb
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\obj\Debug\net6.0\HomePracticeI.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\obj\Debug\net6.0\HomePracticeI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\obj\Debug\net6.0\HomePracticeI.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\obj\Debug\net6.0\HomePracticeI.AssemblyInfo.cs
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\obj\Debug\net6.0\HomePracticeI.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\obj\Debug\net6.0\HomePracticeI.dll
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\obj\Debug\net6.0\refint\HomePracticeI.dll
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\obj\Debug\net6.0\HomePracticeI.pdb
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\obj\Debug\net6.0\HomePracticeI.genruntimeconfig.cache
+C:\Users\matej\source\repos\HomePracticeI\HomePracticeI\obj\Debug\net6.0\ref\HomePracticeI.dll

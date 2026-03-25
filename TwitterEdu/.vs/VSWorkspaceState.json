@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\TwitterEduApi",
+    "\\TwitterEduApi\\src",
+    "\\TwitterEduApi\\src\\TwitterEdu.Api",
+    "\\TwitterEduApi\\src\\TwitterEdu.Data",
+    "\\TwitterEduUi"
+  ],
+  "SelectedNode": "\\TwitterEduApi\\src\\TwitterEdu.Data\\AppDbContext.cs",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\bin\Debug\net7.0\RandomNumbersII.exe
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\bin\Debug\net7.0\RandomNumbersII.deps.json
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\bin\Debug\net7.0\RandomNumbersII.runtimeconfig.json
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\bin\Debug\net7.0\RandomNumbersII.dll
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\bin\Debug\net7.0\RandomNumbersII.pdb
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\obj\Debug\net7.0\RandomNumbersII.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\obj\Debug\net7.0\RandomNumbersII.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\obj\Debug\net7.0\RandomNumbersII.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\obj\Debug\net7.0\RandomNumbersII.AssemblyInfo.cs
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\obj\Debug\net7.0\RandomNumbersII.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\obj\Debug\net7.0\RandomNumbersII.dll
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\obj\Debug\net7.0\refint\RandomNumbersII.dll
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\obj\Debug\net7.0\RandomNumbersII.pdb
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\obj\Debug\net7.0\RandomNumbersII.genruntimeconfig.cache
+C:\Users\matej\source\repos\RandomNumbersII\RandomNumbersII\obj\Debug\net7.0\ref\RandomNumbersII.dll

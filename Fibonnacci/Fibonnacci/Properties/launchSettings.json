@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Fibonnacci": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

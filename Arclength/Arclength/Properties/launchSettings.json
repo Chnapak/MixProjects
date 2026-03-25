@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Arclength": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

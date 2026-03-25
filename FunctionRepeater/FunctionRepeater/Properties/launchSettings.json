@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "FunctionRepeater": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

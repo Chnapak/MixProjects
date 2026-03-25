@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Haxagon Message Signer</title>
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.7.0/dist/ethers.umd.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body style="font-family: sans-serif; text-align: center; margin-top: 50px;">
+  <h1>🔐 Sign Haxagon Message</h1>
+  
+  <p>
+    <label for="message">Message to sign:</label><br/>
+    <input id="message" type="text" value="haxagon:123456789" style="width: 300px;"/>
+  </p>
+  
+  <button id="connect">Connect Wallet</button>
+  <button id="sign" disabled>Sign Message</button>
+
+
+  <input id="signiture" type="text" value="0x..." style="width: 300px;"/>
+  <button id="complete">Complete</button>
+
+  <pre id="output" style="white-space: pre-wrap; margin-top: 30px;"></pre>
+</body>
+</html>

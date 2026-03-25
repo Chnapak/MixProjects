@@ -1,0 +1,14 @@
+C:\Users\matej\source\repos\PraSe\PraSe\bin\Debug\net9.0\PraSe.exe
+C:\Users\matej\source\repos\PraSe\PraSe\bin\Debug\net9.0\PraSe.deps.json
+C:\Users\matej\source\repos\PraSe\PraSe\bin\Debug\net9.0\PraSe.runtimeconfig.json
+C:\Users\matej\source\repos\PraSe\PraSe\bin\Debug\net9.0\PraSe.dll
+C:\Users\matej\source\repos\PraSe\PraSe\bin\Debug\net9.0\PraSe.pdb
+C:\Users\matej\source\repos\PraSe\PraSe\obj\Debug\net9.0\PraSe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\PraSe\PraSe\obj\Debug\net9.0\PraSe.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\PraSe\PraSe\obj\Debug\net9.0\PraSe.AssemblyInfo.cs
+C:\Users\matej\source\repos\PraSe\PraSe\obj\Debug\net9.0\PraSe.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\PraSe\PraSe\obj\Debug\net9.0\PraSe.dll
+C:\Users\matej\source\repos\PraSe\PraSe\obj\Debug\net9.0\refint\PraSe.dll
+C:\Users\matej\source\repos\PraSe\PraSe\obj\Debug\net9.0\PraSe.pdb
+C:\Users\matej\source\repos\PraSe\PraSe\obj\Debug\net9.0\PraSe.genruntimeconfig.cache
+C:\Users\matej\source\repos\PraSe\PraSe\obj\Debug\net9.0\ref\PraSe.dll

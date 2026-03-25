@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DictonaryProcuder": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

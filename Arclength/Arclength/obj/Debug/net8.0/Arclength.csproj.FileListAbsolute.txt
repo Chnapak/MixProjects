@@ -1,0 +1,14 @@
+C:\Users\matej\source\repos\Arclength\Arclength\bin\Debug\net8.0\Arclength.exe
+C:\Users\matej\source\repos\Arclength\Arclength\bin\Debug\net8.0\Arclength.deps.json
+C:\Users\matej\source\repos\Arclength\Arclength\bin\Debug\net8.0\Arclength.runtimeconfig.json
+C:\Users\matej\source\repos\Arclength\Arclength\bin\Debug\net8.0\Arclength.dll
+C:\Users\matej\source\repos\Arclength\Arclength\bin\Debug\net8.0\Arclength.pdb
+C:\Users\matej\source\repos\Arclength\Arclength\obj\Debug\net8.0\Arclength.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\Arclength\Arclength\obj\Debug\net8.0\Arclength.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\Arclength\Arclength\obj\Debug\net8.0\Arclength.AssemblyInfo.cs
+C:\Users\matej\source\repos\Arclength\Arclength\obj\Debug\net8.0\Arclength.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\Arclength\Arclength\obj\Debug\net8.0\Arclength.dll
+C:\Users\matej\source\repos\Arclength\Arclength\obj\Debug\net8.0\refint\Arclength.dll
+C:\Users\matej\source\repos\Arclength\Arclength\obj\Debug\net8.0\Arclength.pdb
+C:\Users\matej\source\repos\Arclength\Arclength\obj\Debug\net8.0\Arclength.genruntimeconfig.cache
+C:\Users\matej\source\repos\Arclength\Arclength\obj\Debug\net8.0\ref\Arclength.dll

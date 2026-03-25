@@ -1,0 +1,72 @@
+.blue {
+    background-color: blue;
+    margin: 0 auto;
+    width: 50%;
+    text-align: right;
+}
+.blue h3{
+    text-align: center;
+    border-bottom-style: solid;
+    border-color: red;
+}
+.blue img{
+    width: 25%;
+}
+.blue p{
+    text-align: justify;
+    margin: 0 10px;
+}
+.green{
+    background-color: lime;
+    margin: 0 auto;
+    width: 50%;
+    text-align: center;   
+}
+.green h3{
+    border-style: solid;
+    text-align: right;
+}
+.green img{
+    width: 15%;
+}
+.green p{
+    background-color: pink;
+}
+.yellow{
+    background-color: yellow;
+    margin: 0 auto;
+    width: 50%;
+    text-align: left;
+}
+.yellow h3{
+    color: yellow;
+    background-color: black;
+}
+.yellow p{
+    text-align: right;
+    color: yellow;
+    background-color: black;
+}
+.yellow img{
+    width: 20%;
+}
+.leftside{
+    text-align: left;
+    color: black;
+}
+.leftside h3{
+    color: black;
+    background-color: transparent;
+    text-align: left;
+    border-style: none;
+}
+.leftside p{
+    color: black;
+    text-align: left;
+    background-color: transparent;
+    border-style: none;
+    margin: 0;
+}
+.leftside img {
+    width: 10%;
+}

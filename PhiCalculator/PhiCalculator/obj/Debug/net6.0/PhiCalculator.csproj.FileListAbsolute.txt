@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\bin\Debug\net6.0\PhiCalculator.exe
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\bin\Debug\net6.0\PhiCalculator.deps.json
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\bin\Debug\net6.0\PhiCalculator.runtimeconfig.json
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\bin\Debug\net6.0\PhiCalculator.dll
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\bin\Debug\net6.0\PhiCalculator.pdb
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\obj\Debug\net6.0\PhiCalculator.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\obj\Debug\net6.0\PhiCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\obj\Debug\net6.0\PhiCalculator.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\obj\Debug\net6.0\PhiCalculator.AssemblyInfo.cs
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\obj\Debug\net6.0\PhiCalculator.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\obj\Debug\net6.0\PhiCalculator.dll
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\obj\Debug\net6.0\refint\PhiCalculator.dll
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\obj\Debug\net6.0\PhiCalculator.pdb
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\obj\Debug\net6.0\PhiCalculator.genruntimeconfig.cache
+C:\Users\matej\source\repos\PhiCalculator\PhiCalculator\obj\Debug\net6.0\ref\PhiCalculator.dll

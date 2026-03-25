@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\bin\Debug\net6.0\Kalkulacka.exe
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\bin\Debug\net6.0\Kalkulacka.deps.json
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\bin\Debug\net6.0\Kalkulacka.runtimeconfig.json
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\bin\Debug\net6.0\Kalkulacka.dll
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\bin\Debug\net6.0\Kalkulacka.pdb
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\obj\Debug\net6.0\Kalkulacka.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\obj\Debug\net6.0\Kalkulacka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\obj\Debug\net6.0\Kalkulacka.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\obj\Debug\net6.0\Kalkulacka.AssemblyInfo.cs
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\obj\Debug\net6.0\Kalkulacka.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\obj\Debug\net6.0\Kalkulacka.dll
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\obj\Debug\net6.0\refint\Kalkulacka.dll
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\obj\Debug\net6.0\Kalkulacka.pdb
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\obj\Debug\net6.0\Kalkulacka.genruntimeconfig.cache
+C:\Users\matej\source\repos\Kalkulačka\Kalkulačka\obj\Debug\net6.0\ref\Kalkulacka.dll

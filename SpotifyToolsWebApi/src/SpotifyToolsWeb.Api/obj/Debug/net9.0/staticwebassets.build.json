@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "jO4gDIk6OMlZl5i5YRjuhzMz/yvUVTZ0j4JEHIEXdZw=",
+  "Source": "SpotifyToolsWeb.Api",
+  "BasePath": "_content/SpotifyToolsWeb.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

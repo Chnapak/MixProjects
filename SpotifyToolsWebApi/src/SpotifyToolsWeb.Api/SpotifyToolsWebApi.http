@@ -1,0 +1,6 @@
+@SpotifyToolsWebApi_HostAddress = http://localhost:5194
+
+GET {{SpotifyToolsWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

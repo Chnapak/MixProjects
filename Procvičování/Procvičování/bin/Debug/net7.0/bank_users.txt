@@ -1,0 +1,7 @@
+3eefba0d-5af3-4c54-ada9-3ce9b1e9e5b1;Luka Müller; DE;132100
+5f6fb011-def1-44be-a3e1-70dd980608b1;Astrid Andersson; SE;23000
+953231d9-cd79-4d78-bf59-3005a5785450;Edita Keller;CH;415000
+2bc88c39-c449-4e3f-98fc-30f2fd5dd801;Luděk Březina; CZ;1
+9b373e1d-2e47-4c59-8337-80947264ab38;García Hernández;ES;231
+953231d9-cd79-4d78-bf59-3005a5785450;Dorian Lüthi; CH;375000
+2bc88c39-c449-4e3f-98fc-30f2fd5dd801;Malvína Straková;CZ;5

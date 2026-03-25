@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\SpotifyToolsWeb.Api.props" />
+</Project>

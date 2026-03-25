@@ -1,0 +1,15 @@
+C:\Users\matej\source\repos\Sentences\Sentences\bin\Debug\net6.0\Sentences.exe
+C:\Users\matej\source\repos\Sentences\Sentences\bin\Debug\net6.0\Sentences.deps.json
+C:\Users\matej\source\repos\Sentences\Sentences\bin\Debug\net6.0\Sentences.runtimeconfig.json
+C:\Users\matej\source\repos\Sentences\Sentences\bin\Debug\net6.0\Sentences.dll
+C:\Users\matej\source\repos\Sentences\Sentences\bin\Debug\net6.0\Sentences.pdb
+C:\Users\matej\source\repos\Sentences\Sentences\obj\Debug\net6.0\Sentences.csproj.AssemblyReference.cache
+C:\Users\matej\source\repos\Sentences\Sentences\obj\Debug\net6.0\Sentences.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matej\source\repos\Sentences\Sentences\obj\Debug\net6.0\Sentences.AssemblyInfoInputs.cache
+C:\Users\matej\source\repos\Sentences\Sentences\obj\Debug\net6.0\Sentences.AssemblyInfo.cs
+C:\Users\matej\source\repos\Sentences\Sentences\obj\Debug\net6.0\Sentences.csproj.CoreCompileInputs.cache
+C:\Users\matej\source\repos\Sentences\Sentences\obj\Debug\net6.0\Sentences.dll
+C:\Users\matej\source\repos\Sentences\Sentences\obj\Debug\net6.0\refint\Sentences.dll
+C:\Users\matej\source\repos\Sentences\Sentences\obj\Debug\net6.0\Sentences.pdb
+C:\Users\matej\source\repos\Sentences\Sentences\obj\Debug\net6.0\Sentences.genruntimeconfig.cache
+C:\Users\matej\source\repos\Sentences\Sentences\obj\Debug\net6.0\ref\Sentences.dll
